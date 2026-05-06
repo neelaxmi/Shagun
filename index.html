@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shagun | Professional Profile</title>
+    <style>
+        /* --- PRO CSS & VFX --- */
+        :root {
+            --primary-color: #00ffcc;
+            --bg-color: #0a0a0a;
+            --text-main: #ffffff;
+            --text-muted: #a0a0a0;
+            --card-bg: #151515;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            overflow-x: hidden;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes glow {
+            0% { box-shadow: 0 0 10px var(--primary-color); }
+            50% { box-shadow: 0 0 25px var(--primary-color); }
+            100% { box-shadow: 0 0 10px var(--primary-color); }
+        }
+
+        /* Header */
+        header {
+            background: rgba(10, 10, 10, 0.9);
+            backdrop-filter: blur(10px);
+            padding: 20px 50px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #333;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 20px;
+            margin-top: 50px;
+            animation: fadeIn 1s ease-out;
+        }
+
+        .profile-container {
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        .profile-pic {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--primary-color);
+            animation: glow 3s infinite;
+            /* REPLACE THE LINK BELOW WITH YOUR ACTUAL PHOTO LINK */
+        }
+
+        .hero h2 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero h2 span {
+            color: var(--primary-color);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Sections General */
+        .section {
+            padding: 100px 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            text-align: center;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Cards Layout */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #222;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 255, 204, 0.2);
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        .card-img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            object-fit: cover;
+            height: 200px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #050505;
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #222;
+            margin-top: 50px;
+        }
+
+        footer p {
+            color: var(--text-muted);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header { padding: 20px; flex-direction: column; gap: 15px; }
+            nav a { margin: 0 10px; }
+            .hero h2 { font-size: 2.5rem; }
+            .section { padding: 60px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Professional Header -->
+    <header>
+        <h1>SHAGUN.</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education & Goals</a>
+            <a href="#passions">Passions</a>
+        </nav>
+    </header>
+
+    <!-- Hero / Intro Section with VFX Glow -->
+    <section class="hero" id="about">
+        <div>
+            <div class="profile-container">
+                <!-- Replace src with your image file name, e.g., src="my-photo.jpg" -->
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Shagun Profile Picture" class="profile-pic">
+            </div>
+            <h2>Hi, I'm <span>Shagun</span></h2>
+            <p>Dedicated student, creative soul, and aspiring medical professional based in Uttar Pradesh. Blending focused academics with a passion for creative expression.</p>
+        </div>
+    </section>
+
+    <!-- Academic & Career Section -->
+    <section class="section" id="education">
+        <h2 class="section-title">The Journey</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Academics</h3>
+                <p><strong>Status:</strong> 12th Passed</p>
+                <p>Successfully completed my higher secondary education with a strong foundation in the sciences, preparing me for the rigorous path ahead in the medical field.</p>
+            </div>
+            <div class="card">
+                <h3>Current Mission</h3>
+                <p><strong>Goal:</strong> NEET Aspirant</p>
+                <p>Currently dedicating my time, focus, and energy to preparing for the National Eligibility cum Entrance Test (NEET). Committed to the grind and building a future in healthcare.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Passions & Hobbies Section (Great place for GIFs) -->
+    <section class="section" id="passions">
+        <h2 class="section-title">Beyond the Books</h2>
+        <div class="grid">
+            <div class="card">
+                <!-- Replace src with a cool dancing GIF -->
+                <img src="https://media.giphy.com/media/3o7TKMt1VVNkHV2PaE/giphy.gif" alt="Dancing GIF" class="card-img">
+                <h3>Dance</h3>
+                <p>When I'm not buried in textbooks, I'm moving. Dancing is my ultimate stress reliever, creative outlet, and way to express the rhythm of life.</p>
+            </div>
+            <div class="card">
+                <!-- Replace src with a fun/crazy aesthetic GIF -->
+                <img src="https://media.giphy.com/media/l41YkxvU8c7J7Bba0/giphy.gif" alt="Creative GIF" class="card-img">
+                <h3>Doing Crazy Things</h3>
+                <p>Life is too short to be boring. I love experimenting, trying new creative ideas, and bringing a spark of unpredictable energy to everything I do.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Footer -->
+    <footer>
+        <p>&copy; 2026 Shagun. Built with passion and code.</p>
+        <p style="margin-top: 10px; font-size: 0.9em;">Uttar Pradesh, India</p>
+    </footer>
+
+</body>
+</html>
